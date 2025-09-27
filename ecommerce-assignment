@@ -1,6 +1,3 @@
--- ecommerce_schema_full.sql
--- Enhanced E-Commerce Store schema with sample data, multi-warehouse inventory, variants, coupons, and multiple payments
-
 CREATE DATABASE IF NOT EXISTS ecommerce_db_full
 DEFAULT CHARACTER SET utf8mb4
 DEFAULT COLLATE utf8mb4_unicode_ci;

@@ -71,7 +71,6 @@ Table warehouses {
   location varchar
   created_at timestamp
 }
-
 Table inventory {
   inventory_id bigint [pk]
   product_id bigint [ref: > products.product_id]
@@ -130,7 +129,6 @@ Table reviews {
   body text
   created_at timestamp
 }
-
 // Relationships
 Ref: product_variants.product_id > products.product_id
 Ref: product_categories.product_id > products.product_id
